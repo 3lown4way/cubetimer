@@ -1,0 +1,7 @@
+
+:root{color-scheme:light dark;font:15px system-ui,sans-serif}
+body{max-width:960px;margin:24px auto;padding:0 16px}h1{font-size:23px;margin:0 0 8px}p{line-height:1.5;opacity:.8}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:12px}figure{margin:0;min-width:0}figcaption{text-align:center;font-weight:600;padding:8px}canvas{display:block;width:100%;aspect-ratio:1;touch-action:none;cursor:grab}
+.controls{display:flex;flex-wrap:wrap;gap:9px;align-items:center;margin:12px 0}button,select,input,textarea{font:inherit}button,select{padding:7px 10px}textarea{display:block;width:100%;box-sizing:border-box;padding:10px;resize:vertical}input[type=range]{accent-color:#578dd6}.wide{flex:1;min-width:100px}#message{min-height:1.4em;color:#cf5555}label{display:block;margin-top:8px}small{opacity:.75}
+@media(max-width:520px){body{margin:12px auto;padding:0 9px}figcaption{font-size:12px}}
+#taskDemo,#referenceDemo,#referenceSlow,#pair4,#wideDemo,#case4,#caseA,#caseB,#caseC,#cutDemo,[data-alg="Rw U Rw' U' Fw D Rw2 x U2 y' 2R 2R'"],#cubeModel,#referenceTiming,#mode,#referenceStatus,#rhythmStatus{display:none}
